@@ -1,0 +1,78 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    height: 100%;
+    background-color: rgb(224, 211, 193);
+}
+#h1tag{
+    padding-top: 20px;
+    padding-bottom: 20px;
+    color: rgb(196, 15, 15);
+    text-align: center;
+
+}
+#outerdiv{
+    height: 70vh;
+    display: flex;
+    justify-content:center;
+    align-items:center;
+}
+#tik{
+    height: 300px;
+    width: 300px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.box{
+    height: 30%;
+    width: 30%;
+}
+.b{
+    height: 100%;
+    width: 100%;
+    font-size: 2rem;
+    color: rgb(63, 54, 151);
+    border-radius: 5px;
+    border: none;
+    background-color: rgb(163, 194, 194);
+}
+.b:not(:disabled):hover {
+    background-color:rgb(180, 227, 227);
+    cursor: pointer;
+}
+#div-spantag{
+    text-align: center;
+}
+.div-spantagclass{
+    display: none;
+}
+#spantag{
+    font-size: 2rem;
+}
+
+#div-btn{
+    text-align:center;
+}
+#btn-reset{
+    background-color: rgb(214, 149, 84);
+    text-align: center;
+    font-weight: 500;
+    height: 3rem;
+    width: 7rem;
+    border-radius: 5px;
+}
+#btn-reset:hover{
+    background-color: rgb(227, 176, 126);
+}
+#confetti-canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+    width: 100%;
+    height: 100%;
+    z-index: 999;
+}
